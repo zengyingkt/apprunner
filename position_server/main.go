@@ -133,7 +133,6 @@ func main() {
 		if err != nil {
 			log.Println(err)
 		}
-		return
 	}
 	kalshiWebsocket, err := kalshi_api_client.NewKalshiWebsocketV2(
 		"wss://api.elections.kalshi.com/trade-api/ws/v2",
